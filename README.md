@@ -27,12 +27,14 @@ and hourly prices.
 Built with Python, FastAPI, vanilla JavaScript and SQLite.
 [Repository](https://github.com/Winthermannen/the-battery-dilemma)
 
-**Bread Rise Planner (Jäsplaneraren)** — an app that calculates yeast amounts and
-rising schedules from a recipe, kitchen temperatures and available time.
-Built with Node.js, vanilla JavaScript, HTML and CSS.
-[Repository](https://github.com/Winthermannen/bread-rise-planner)
-
-Both projects were made public in December 2026.
+**CrowdPulse** — a forecasting experiment on the 2027 French presidential election.
+It compares the crowd (Polymarket's implied odds) with an independent AI jury of
+Claude and DeepSeek, records both every day, and emails an alert when they
+disagree by 3 percentage points or more. The election result settles who was
+right, scored with a multi-class Brier score.
+Built with Python, GitHub Actions and an MCP server.
+[Repository](https://github.com/Winthermannen/crowdpulse-french-election-2027) ·
+[Live dashboard](https://winthermannen.github.io/crowdpulse-french-election-2027/)
 
 ## Links
 
